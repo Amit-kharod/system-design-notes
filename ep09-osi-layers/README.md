@@ -4,7 +4,7 @@
 
 These are the notes for Episode 9. The video explains everything step by step in Hindi; these notes follow the same path in simple English, go a little deeper, and are made to be revised quickly before an interview. Boxes marked **Beyond the video** are extra material the video had no time for.
 
-- Video: OSI Model & TCP/IP Layers Explained (System Design Ki Pathshala Ep 9), public from Sun 6 Dec 2026, 8:30 PM IST · *link added when the episode is published*
+- Video: [OSI Model & TCP/IP Layers Explained (System Design Ki Pathshala Ep 9)](https://youtu.be/WgIz9qo7n8k), public from Sun 6 Dec 2026, 8:30 PM IST
 - PDF of these notes: [ep09-osi-layers.pdf](ep09-osi-layers.pdf)
 - Previous episode: [Ep 8: How HTTPS Works](../ep08-https/README.md) · Next: Ep 10, what happens when you type a URL and press Enter
 

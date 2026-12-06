@@ -16,7 +16,7 @@ The videos explain each topic step by step in Hindi. These notes are the written
 | 6 | HTTP Status Codes, Headers & Cookies | [Watch](https://youtu.be/NPbAgb-joSk) | [Read](ep06-status-headers-cookies/README.md) | [Download](ep06-status-headers-cookies/ep06-status-headers-cookies.pdf) |
 | 7 | HTTP/1.1 vs HTTP/2 vs HTTP/3 | [Watch](https://youtu.be/rj2QsQdeYt8) | [Read](ep07-http-versions/README.md) | [Download](ep07-http-versions/ep07-http-versions.pdf) |
 | 8 | How HTTPS Works | [Watch](https://youtu.be/69YapK_UNQA) | [Read](ep08-https/README.md) | [Download](ep08-https/ep08-https.pdf) |
-| 9 | OSI Model & TCP/IP Layers | Sun 6 Dec, 8:30 PM IST | [Read](ep09-osi-layers/README.md) | [Download](ep09-osi-layers/ep09-osi-layers.pdf) |
+| 9 | OSI Model & TCP/IP Layers | [Watch](https://youtu.be/WgIz9qo7n8k) | [Read](ep09-osi-layers/README.md) | [Download](ep09-osi-layers/ep09-osi-layers.pdf) |
 
 More episodes are added as the videos come out. The whole series is in one playlist: [System Design (Hindi) on YouTube](https://www.youtube.com/playlist?list=PLL6fhUZc55nw).
 
