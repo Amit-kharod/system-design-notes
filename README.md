@@ -9,9 +9,14 @@ The videos explain each topic step by step in Hindi. These notes are the written
 | Ep | Topic | Video | Notes | PDF |
 |---|---|---|---|---|
 | 1 | IP Address | [Watch](https://youtu.be/SKMoZyz1eAI) | [Read](ep01-ip-address/README.md) | [Download](ep01-ip-address/ep01-ip-address.pdf) |
-| 2 | Subnet Mask, Private IP & NAT | [Watch](https://youtu.be/T-njBlfwpW8) (from Tue 17 Nov, 8:00 PM IST) | [Read](ep02-subnet-mask-nat/README.md) | [Download](ep02-subnet-mask-nat/ep02-subnet-mask-nat.pdf) |
-| 3 | DNS (Domain Name System) | [Watch](https://youtu.be/TAeHMpvWGFA) (from Thu 19 Nov, 8:00 PM IST) | [Read](ep03-dns/README.md) | [Download](ep03-dns/ep03-dns.pdf) |
-| 4 | TCP vs UDP | [Watch](https://youtu.be/dI7rIUbGgcw) (from Sat 21 Nov, 8:00 PM IST) | [Read](ep04-tcp-udp/README.md) | [Download](ep04-tcp-udp/ep04-tcp-udp.pdf) |
+| 2 | Subnet Mask, Private IP & NAT | [Watch](https://youtu.be/T-njBlfwpW8) | [Read](ep02-subnet-mask-nat/README.md) | [Download](ep02-subnet-mask-nat/ep02-subnet-mask-nat.pdf) |
+| 3 | DNS (Domain Name System) | [Watch](https://youtu.be/VmdwQ-Zo7Uc) | [Read](ep03-dns/README.md) | [Download](ep03-dns/ep03-dns.pdf) |
+| 4 | TCP vs UDP | [Watch](https://youtu.be/dI7rIUbGgcw) | [Read](ep04-tcp-udp/README.md) | [Download](ep04-tcp-udp/ep04-tcp-udp.pdf) |
+| 5 | How HTTP Works | [Watch](https://youtu.be/eHdgR6WDYsI) | [Read](ep05-http/README.md) | [Download](ep05-http/ep05-http.pdf) |
+| 6 | HTTP Status Codes, Headers & Cookies | [Watch](https://youtu.be/NPbAgb-joSk) | [Read](ep06-status-headers-cookies/README.md) | [Download](ep06-status-headers-cookies/ep06-status-headers-cookies.pdf) |
+| 7 | HTTP/1.1 vs HTTP/2 vs HTTP/3 | [Watch](https://youtu.be/rj2QsQdeYt8) | [Read](ep07-http-versions/README.md) | [Download](ep07-http-versions/ep07-http-versions.pdf) |
+| 8 | How HTTPS Works | [Watch](https://youtu.be/69YapK_UNQA) | [Read](ep08-https/README.md) | [Download](ep08-https/ep08-https.pdf) |
+| 9 | OSI Model & TCP/IP Layers | Sun 6 Dec, 8:30 PM IST | [Read](ep09-osi-layers/README.md) | [Download](ep09-osi-layers/ep09-osi-layers.pdf) |
 
 More episodes are added as the videos come out. The whole series is in one playlist: [System Design (Hindi) on YouTube](https://www.youtube.com/playlist?list=PLL6fhUZc55nw).
 
@@ -38,22 +43,22 @@ Open an issue with the episode number and the line. Corrections are welcome.
 
 ## Building the PDF
 
-The diagrams are drawn by code, and the PDF is printed from the same Markdown file, so the notes and the PDF never differ. You need Python 3 with the `markdown` package, and Node.js with `playwright-core` and a Chromium (`npm i playwright-core && npx playwright install chromium`). For Ep 1 (for Ep 2, use `diagrams_ep02.py`, the folder `ep02-subnet-mask-nat`, the topic "Subnet Mask, Private IP & NAT" and the number 2):
+The diagrams are drawn by code, and the PDF is printed from the same Markdown file, so the notes and the PDF never differ. You need Python 3 with the `markdown` package, and Node.js with `playwright-core` and a Chromium (`npm i playwright-core && npx playwright install chromium`). For Ep 2:
 
 ```bash
-python3 tools/diagrams_ep01.py
+python3 tools/diagrams_ep02.py
 ```
 
 ```bash
-node tools/check_diagrams.mjs ep01-ip-address/diagrams
+node tools/check_diagrams.mjs ep02-subnet-mask-nat/diagrams
 ```
 
 ```bash
-python3 tools/build_pdf.py ep01-ip-address "IP Address" 1
+python3 tools/build_pdf.py ep02-subnet-mask-nat "Subnet Mask, Private IP & NAT" 2
 ```
 
 ```bash
-node tools/print_pdf.mjs ep01-ip-address/notes.html ep01-ip-address/ep01-ip-address.pdf "Code Man · System Design · Ep 1: IP Address"
+node tools/print_pdf.mjs ep02-subnet-mask-nat/notes.html ep02-subnet-mask-nat/ep02-subnet-mask-nat.pdf "Code Man · System Design · Ep 2: Subnet Mask, Private IP & NAT"
 ```
 
-For the fonts, put `inter.woff2` and `jbm.woff2` (Inter and JetBrains Mono, both free under the SIL Open Font License) in a `fonts/` folder, or set `NOTES_FONTS`; without them a system font is used. The first command draws the diagrams, the second checks that no text runs off a diagram, out of its box or over other text, the third writes `notes.html`, and the fourth prints the PDF.
+The first command draws the diagrams, the second checks that no text runs off a diagram, out of its box or over other text, the third writes `notes.html`, and the fourth prints the PDF.

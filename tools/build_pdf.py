@@ -24,6 +24,48 @@ COVERS = {
         'and IPv6. With worked examples, diagrams, code and interview questions.',
         ['subnet mask', '/24', 'AND', 'gateway', 'broadcast', 'subnetting', 'DHCP', 'private IP', 'NAT', 'ports',
          'CGNAT', 'IPv6', 'interview questions']),
+    'ep03-dns': (
+        'How a name becomes an address: the name tree and delegation, the resolver, recursive and iterative '
+        'queries, root, TLD and authoritative servers, record types, cache and TTL, DNS for traffic, and the '
+        '2021 outage. With real rows, diagrams, code and interview questions.',
+        ['DNS', 'name tree', 'delegation', 'resolver', 'recursive', 'iterative', 'root hints', 'anycast',
+         'A / AAAA / CNAME / MX', 'TTL', 'cache', 'failover', 'interview questions']),
+    'ep04-tcp-udp': (
+        'Two ways to send data: ports, the TCP three-way handshake, sequence numbers and ACKs, a lost segment and the resend, '
+        'head-of-line blocking, the UDP datagram, why calls skip lost packets, who uses which, and QUIC under HTTP/3. '
+        'With real numbers, diagrams, code and interview questions.',
+        ['TCP', 'UDP', 'ports', 'three-way handshake', 'SYN / ACK', 'sequence number', 'resend', 'head-of-line blocking',
+         '20 vs 8 bytes', 'checksum', 'QUIC', 'HTTP/3', 'interview questions']),
+    'ep05-http': (
+        'The language between your browser and a server: a real request and response read line by line, headers, the status '
+        'line, the methods on Instagram\'s app, GraphQL, four confusing pairs, safe and idempotent, why a retried POST can charge you twice, and idempotency keys. '
+        'With real captures, diagrams, code and interview questions.',
+        ['HTTP', 'request line', 'headers', 'status line', '200 OK', 'GET', 'POST', 'PUT vs PATCH', 'DELETE', 'HEAD / OPTIONS',
+         'safe', 'idempotent', 'idempotency key', 'interview questions']),
+    'ep06-status-headers-cookies': (
+        'What the server says back: the five families of status codes, 401 vs 403, 404 vs 500, 502 vs 504 behind a load '
+        'balancer, the headers that matter, caching with ETag and 304, and how cookies keep you logged in. '
+        'With real responses, diagrams, code and interview questions.',
+        ['status codes', '2xx / 3xx', '401 vs 403', '404 vs 500', '502 vs 504', 'headers', 'Cache-Control', 'ETag / 304',
+         'cookies', 'Set-Cookie', 'session ID', 'HttpOnly / Secure / SameSite', 'interview questions']),
+    'ep07-http-versions': (
+        'Why one page needs 60+ requests and how each version sends them: HTTP/1.1 and keep-alive, six connections, '
+        'head-of-line blocking, HTTP/2 streams and multiplexing, HPACK, HTTP/3 on QUIC over UDP, 0-RTT and connection '
+        'migration. With real tests, diagrams, code and interview questions.',
+        ['HTTP/1.1', 'keep-alive', '6 connections', 'head-of-line blocking', 'HTTP/2', 'streams', 'multiplexing', 'HPACK',
+         'HTTP/3', 'QUIC', '0-RTT', 'alt-svc', 'interview questions']),
+    'ep08-https': (
+        'What the cafe WiFi can read and how HTTPS stops it: symmetric and asymmetric keys, Diffie-Hellman, the TLS 1.3 '
+        'handshake step by step, certificates and the chain of trust, and what the padlock does not promise. '
+        'With real captures, diagrams, code and interview questions.',
+        ['HTTPS', 'TLS 1.3', 'symmetric', 'asymmetric', 'Diffie-Hellman', 'handshake', 'certificate', 'chain of trust',
+         'certificate authority', 'SNI', 'man in the middle', 'interview questions']),
+    'ep09-osi-layers': (
+        'How IP, TCP, TLS and HTTP sit inside each other: one request wrapped and unwrapped layer by layer, the 4-layer '
+        'TCP/IP model vs the 7-layer OSI model, and where load balancers, firewalls and debugging live. '
+        'With real examples, diagrams and interview questions.',
+        ['layers', 'encapsulation', 'TCP/IP model', 'OSI model', 'Layer 4', 'Layer 7', 'MAC address', 'frame', 'NLB vs ALB',
+         'firewall', 'WAF', 'interview questions']),
 }
 blurb, chips = COVERS.get(EP, ('Everything in the video, with worked examples, diagrams and interview questions.', []))
 
@@ -90,6 +132,7 @@ code{{font-family:{MONO};font-size:9.2pt;background:#eef4fa;border-radius:4px;pa
 pre{{background:#f3f7fb;border:1px solid #dbe4ef;border-radius:6px;padding:3mm 3.5mm;margin:1.5mm 0 4mm;page-break-inside:avoid;break-inside:avoid;white-space:pre-wrap}}
 pre code{{background:none;padding:0;font-size:8.5pt;line-height:1.45;color:#1a2640}}
 blockquote{{margin:3mm 0 4mm;padding:2.6mm 4mm 1mm;background:#f2f8fd;border-left:4px solid #8fd0f2;border-radius:0 6px 6px 0;page-break-inside:avoid;break-inside:avoid}}
+p:has(>strong:only-child){{break-after:avoid;page-break-after:avoid}}
 .beyond{{color:#2f6fa8!important}} .gap{{height:0}}
 table{{border-collapse:collapse;width:100%;margin:1.5mm 0 4mm;font-size:9.6pt;page-break-inside:avoid;break-inside:avoid}}
 th{{background:#1a2640;color:#fff;text-align:left;padding:5px 8px;font-weight:700}} td{{padding:4.5px 8px;border-bottom:1px solid #dbe4ef}}
