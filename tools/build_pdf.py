@@ -66,6 +66,12 @@ COVERS = {
         'With real examples, diagrams and interview questions.',
         ['layers', 'encapsulation', 'TCP/IP model', 'OSI model', 'Layer 4', 'Layer 7', 'MAC address', 'frame', 'NLB vs ALB',
          'firewall', 'WAF', 'interview questions']),
+    'ep10-type-a-url': (
+        'One Enter, measured step by step: address or search, HSTS, DNS from the caches to the name servers, the TCP '
+        'handshake, the TLS key built with small numbers, certificates and signatures, QUIC, Meta\'s edge and data center, '
+        'the 301 and the 200, DOM to paint, and where the second really goes. With real timings, diagrams, code and interview questions.',
+        ['URL', 'HSTS', 'DNS', 'TTL', 'TCP handshake', 'TLS 1.3', 'key share', 'certificate', 'digital signature', 'QUIC',
+         'edge server', '301 redirect', 'DOM / CSSOM', 'first paint', 'TTFB', 'interview questions']),
 }
 blurb, chips = COVERS.get(EP, ('Everything in the video, with worked examples, diagrams and interview questions.', []))
 
