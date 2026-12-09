@@ -6,7 +6,7 @@ These are the notes for Episode 11, the first episode of Module 2 ("The front do
 
 - Video: [Latency vs Throughput Explained (System Design Ki Pathshala Ep 11)](https://youtu.be/Uk0eiJr6R7w), public from Wed 9 Dec 2026, 8:30 PM IST
 - PDF of these notes: [ep11-latency-throughput.pdf](ep11-latency-throughput.pdf)
-- Previous episode: [Ep 10: What Happens When You Type a URL](../ep10-type-a-url/README.md) · Next: Ep 12, vertical vs horizontal scaling
+- Previous episode: [Ep 10: What Happens When You Type a URL](../ep10-type-a-url/README.md) · Next: [Ep 12: Vertical vs Horizontal Scaling](../ep12-scaling/README.md)
 
 The running example is real: the same home WiFi and the same laptop as before (a Mac with an Apple M4 chip, macOS 15.6.1), and two real servers of AWS (Amazon Web Services): one in its **Mumbai** region (`ap-south-1`) and one in its **US East, N. Virginia** region (`us-east-1`). Both are AWS's public DynamoDB endpoints, which answer `GET /ping` (behind each name sits a group of AWS machines; we call it "the server" to keep it simple). Every network number was measured from this Mac on **Sat 28 Nov 2026, 10:43-11:00 AM IST** with `ping`, `traceroute`, `curl`, a small Python script and macOS's own `networkQuality` test. The RAM and SSD numbers come from two small C programs run on the same Mac the same morning. Things marked **EXAMPLE** are made up to explain an idea: the highway's times and car counts, the 1,000 MB movie, the 100 requests, the chai stall, the photo on the CDN, and the numbers in the interview questions.
 

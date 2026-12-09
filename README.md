@@ -19,6 +19,7 @@ The videos explain each topic step by step in Hindi. These notes are the written
 | 9 | OSI Model & TCP/IP Layers | [Watch](https://youtu.be/WgIz9qo7n8k) | [Read](ep09-osi-layers/README.md) | [Download](ep09-osi-layers/ep09-osi-layers.pdf) |
 | 10 | What Happens When You Type a URL? | [Watch](https://youtu.be/uF2A3ME6sBM) | [Read](ep10-type-a-url/README.md) | [Download](ep10-type-a-url/ep10-type-a-url.pdf) |
 | 11 | Latency & Throughput | [Watch](https://youtu.be/Uk0eiJr6R7w) | [Read](ep11-latency-throughput/README.md) | [Download](ep11-latency-throughput/ep11-latency-throughput.pdf) |
+| 12 | Vertical vs Horizontal Scaling | [Watch](https://youtu.be/hN_jPzC8Dck) | [Read](ep12-scaling/README.md) | [Download](ep12-scaling/ep12-scaling.pdf) |
 
 More episodes are added as the videos come out. The whole series is in one playlist: [System Design (Hindi) on YouTube](https://www.youtube.com/playlist?list=PLL6fhUZc55nw).
 

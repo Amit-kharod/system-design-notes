@@ -71,7 +71,13 @@ COVERS = {
         'handshake, the TLS key built with small numbers, certificates and signatures, QUIC, Meta\'s edge and data center, '
         'the 301 and the 200, DOM to paint, and where the second really goes. With real timings, diagrams, code and interview questions.',
         ['URL', 'HSTS', 'DNS', 'TTL', 'TCP handshake', 'TLS 1.3', 'key share', 'certificate', 'digital signature', 'QUIC',
-         'edge server', '301 redirect', 'DOM / CSSOM', 'first paint', 'TTFB', 'interview questions']),
+         'edge server', '301 redirect', 'DOM / CSSOM', 'first paint', 'TTFB', 'interview questions']),    'ep12-scaling': (
+        'One big server or many small ones? Load and throughput, scaling up on real AWS machines and prices, its three '
+        'problems, scaling out behind a load balancer, sessions and the login problem, stateless servers with Redis, '
+        'sticky sessions and signed JWTs, auto scaling and draining, and why the database is the hard part. '
+        'With real numbers, diagrams, code and interview questions.',
+        ['load', 'throughput', 'scale up', 'vCPU', 'single point of failure', 'scale out', 'load balancer', 'session',
+         'stateless', 'Redis', 'sticky sessions', 'JWT', 'auto scaling', 'draining', 'sharding', 'interview questions']),
 }
 blurb, chips = COVERS.get(EP, ('Everything in the video, with worked examples, diagrams and interview questions.', []))
 
