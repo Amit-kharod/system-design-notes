@@ -6,7 +6,7 @@ These are the notes for Episode 12, the second episode of Module 2 ("The front d
 
 - Video: [Vertical vs Horizontal Scaling Explained (System Design Ki Pathshala Ep 12)](https://youtu.be/hN_jPzC8Dck), public from Thu 10 Dec 2026, 8:30 PM IST
 - PDF of these notes: [ep12-scaling.pdf](ep12-scaling.pdf)
-- Previous episode: [Ep 11: Latency & Throughput](../ep11-latency-throughput/README.md) · Next: Ep 13, load balancing
+- Previous episode: [Ep 11: Latency & Throughput](../ep11-latency-throughput/README.md) · Next: [Ep 13: Load Balancing, L4 vs L7 & Algorithms](../ep13-lb-algorithms/README.md)
 
 The moment is real: **IRCTC's Tatkal window** (IRCTC = Indian Railway Catering and Tourism Corporation), with the Railways' own numbers for their reservation system. The walk-through is **your own train-booking app** on AWS (Amazon Web Services) in its **Mumbai** region (`ap-south-1`). Every machine size and price is real: AWS's own price data for Mumbai, Linux, On-Demand, published **24 Nov 2026** (unchanged in the file of 3 Dec 2026), with months of **730 hours**, converted at **₹93 per US dollar** (92.98 on 28 Nov 2026). Nothing here says how IRCTC's own servers are built; the Railways have not published that. Things marked **EXAMPLE** are made up to explain an idea: that your app runs on AWS, the user **Rahul**, his session ID `8f3a…c21`, the times 9:58 and 10:00 AM in his story, the cloak-room token 47, the `AWSALB` cookie's value, the token text and its codes 7f3a and c91e, the CPU numbers, the 40 bookings, the 9:45 AM schedule, seat B3 · 47, the 5 % in Amdahl's example and the numbers in "More practice".
 
@@ -497,7 +497,7 @@ print("forged valid:", check(forged))                     # False
 - **Which one**: start vertical. App servers → many small, behind an LB, stateless. Database → one big machine first; it is the hard part (copies must agree). **Replication** = copies on many machines; **sharding** = data split across machines (Module 4).
 - **Figma**: 2020, one Postgres on RDS, > 65 % CPU at peak; traffic ≈ 3x a year; r5.12xlarge → r5.24xlarge (48 → 96 vCPUs); a dozen databases by 2022; first sharded table Sep 2023; "an order of magnitude more complex".
 - **Interview**: vertical vs horizontal (table; start vertical) · stateful vs stateless (app servers stateless, state in DB/Redis) · one LB + two servers + re-login → sessions in each server's memory; fix with Redis, sticky (fragile), or JWT.
-- Next: Ep 13, load balancing. How does the load balancer pick one of 10 servers for each request, and how does it find out that a server is down?
+- Next: [Ep 13, load balancing](../ep13-lb-algorithms/README.md). How does the load balancer pick one of 10 servers for each request, and how does it find out that a server is down?
 
 ## Sources
 

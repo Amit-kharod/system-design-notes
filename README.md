@@ -20,6 +20,8 @@ The videos explain each topic step by step in Hindi. These notes are the written
 | 10 | What Happens When You Type a URL? | [Watch](https://youtu.be/uF2A3ME6sBM) | [Read](ep10-type-a-url/README.md) | [Download](ep10-type-a-url/ep10-type-a-url.pdf) |
 | 11 | Latency & Throughput | [Watch](https://youtu.be/Uk0eiJr6R7w) | [Read](ep11-latency-throughput/README.md) | [Download](ep11-latency-throughput/ep11-latency-throughput.pdf) |
 | 12 | Vertical vs Horizontal Scaling | [Watch](https://youtu.be/hN_jPzC8Dck) | [Read](ep12-scaling/README.md) | [Download](ep12-scaling/ep12-scaling.pdf) |
+| 13 | Load Balancing: L4 vs L7 & Algorithms | [Watch](https://youtu.be/AO_6d4iWfXw) | [Read](ep13-lb-algorithms/README.md) | [Download](ep13-lb-algorithms/ep13-lb-algorithms.pdf) |
+| 14 | Health Checks & Backup Load Balancer | [Watch](https://youtu.be/XUVPbIvt1ik) | [Read](ep14-lb-health-checks/README.md) | [Download](ep14-lb-health-checks/ep14-lb-health-checks.pdf) |
 
 More episodes are added as the videos come out. The whole series is in one playlist: [System Design (Hindi) on YouTube](https://www.youtube.com/playlist?list=PLL6fhUZc55nw).
 

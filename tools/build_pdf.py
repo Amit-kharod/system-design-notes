@@ -78,6 +78,19 @@ COVERS = {
         'With real numbers, diagrams, code and interview questions.',
         ['load', 'throughput', 'scale up', 'vCPU', 'single point of failure', 'scale out', 'load balancer', 'session',
          'stateless', 'Redis', 'sticky sessions', 'JWT', 'auto scaling', 'draining', 'sharding', 'interview questions']),
+    'ep13-lb-algorithms': (
+        'How a load balancer picks a server for every request: one address in front of many servers, L4 vs L7 (the '
+        'parcel\'s label or the request inside), the certificate at the load balancer, round robin, weighted round robin, '
+        'least connections and IP hash, and when to use which. With real examples, diagrams and interview questions.',
+        ['load balancer', 'one address', 'L4', 'L7', 'TCP', 'HTTP', 'TLS at the LB', 'round robin', 'weighted round robin',
+         'least connections', 'IP hash', 'interview questions']),
+    'ep14-lb-health-checks': (
+        'Servers will crash: how a load balancer finds a dead one and stops sending it requests. Health checks '
+        '(interval, timeout, thresholds), active vs passive checks, fail open, draining, and what if the load balancer '
+        'itself dies: a main and a backup sharing a virtual IP (keepalived, VRRP), and the AWS ALB across Availability '
+        'Zones. With real settings, diagrams and interview questions.',
+        ['health check', 'interval', 'timeout', 'thresholds', 'active vs passive', 'fail open', 'draining',
+         'single point of failure', 'virtual IP', 'keepalived', 'VRRP', 'Availability Zones', 'interview questions']),
 }
 blurb, chips = COVERS.get(EP, ('Everything in the video, with worked examples, diagrams and interview questions.', []))
 
